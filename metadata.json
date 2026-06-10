@@ -1,0 +1,6 @@
+{
+  "name": "Farming RPG Blueprint Studio",
+  "description": "An interactive game design document, complete Pygame code generator, and real-time simulator for a 2D farming life simulation game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
